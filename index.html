@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Just Baked By Arshia — Premium Boutique Bakery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="site-header">
+  <a href="#home" class="brand">Just Baked By Arshia <span>Boutique Bakery</span></a>
+  <nav id="main-nav">
+    <div class="nav-links" style="display:flex;align-items:center;gap:2.2rem;">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="nav-ig" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+        </svg>
+      </a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Handcrafted with Love</div>
+    <h1>Crafting Your<br><em>Sweetest</em><br>Memories</h1>
+    <p class="hero-tagline">Every cake is a canvas. Every bite is a story. Premium custom-designed cakes and desserts, baked fresh just for you.</p>
+    <a href="#menu" class="btn-primary">
+      <span>Explore Our Menu</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14M12 5l7 7-7 7"/>
+      </svg>
+    </a>
+  </div>
+  <div class="hero-image-wrap">
+    <div class="hero-image-frame">
+      <div class="hero-cake-placeholder">
+        <svg class="cake-icon-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="60" width="80" height="42" rx="3" fill="rgba(107,31,58,0.12)"/>
+          <rect x="30" y="40" width="60" height="24" rx="3" fill="rgba(107,31,58,0.09)"/>
+          <rect x="42" y="22" width="36" height="22" rx="3" fill="rgba(107,31,58,0.07)"/>
+          <line x1="60" y1="22" x2="60" y2="10" stroke="rgba(201,168,76,0.5)" stroke-width="2"/>
+          <circle cx="60" cy="8" r="3" fill="rgba(201,168,76,0.6)"/>
+          <path d="M20 60 Q28 52 36 60 Q44 68 52 60 Q60 52 68 60 Q76 68 84 60 Q92 52 100 60" stroke="rgba(242,184,198,0.6)" stroke-width="2.5" fill="none"/>
+          <path d="M30 40 Q37 33 45 40 Q53 47 60 40 Q67 33 75 40 Q83 47 90 40" stroke="rgba(242,184,198,0.5)" stroke-width="2" fill="none"/>
+        </svg>
+        <div class="placeholder-label">Your Signature Cake<br>Photo Goes Here</div>
+      </div>
+      <div class="hero-badge">
+        <div class="hero-badge-label">Happy Clients</div>
+        <div class="hero-badge-value">500+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-image">
+    <div class="about-image-inner">A</div>
+  </div>
+  <div class="about-content">
+    <div class="section-eyebrow">The Story</div>
+    <h2>Baked with <em>Passion,</em><br>Served with Love</h2>
+    <p>Hi, I'm Arshia — a self-taught pastry artist with a deep love for turning sugar, flour, and cream into edible works of art. What started as weekend baking for friends and family has grown into a full boutique experience, one carefully crafted cake at a time.</p>
+    <p>Every order is personal. Every design is one-of-a-kind. I use only the finest ingredients — real butter, fresh dairy, and seasonal fruits — to make sure that what reaches your table is not just beautiful, but truly extraordinary.</p>
+    <div class="about-stats">
+      <div>
+        <div class="stat-num">500+</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+      <div>
+        <div class="stat-num">3+</div>
+        <div class="stat-label">Years Baking</div>
+      </div>
+      <div>
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Fresh Daily</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="menu-header fade-up">
+    <div class="section-eyebrow">Our Specialities</div>
+    <div class="gold-divider"><span></span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg><span></span></div>
+    <h2>The <em>Menu</em></h2>
+  </div>
+  <div class="menu-grid">
+    <div class="menu-card fade-up delay-1">
+      <div class="menu-card-img">
+        <div class="menu-card-img-inner cake-bg">🎂</div>
+        <div class="menu-card-tag">Signature</div>
+      </div>
+      <div class="menu-card-body">
+        <h3>Custom Celebration Cakes</h3>
+        <p>Tailored to your vision — birthdays, weddings, anniversaries, and everything in between. Multi-tiered, fondant, buttercream, or semi-naked; you dream it, I bake it.</p>
+        <div class="menu-card-cta">Order Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+    <div class="menu-card fade-up delay-2">
+      <div class="menu-card-img">
+        <div class="menu-card-img-inner cupcake-bg">🧁</div>
+        <div class="menu-card-tag">Fan Favourite</div>
+      </div>
+      <div class="menu-card-body">
+        <h3>Gourmet Cupcakes & Brownies</h3>
+        <p>Perfectly portioned indulgences. From classic red velvet to salted caramel fudge brownies — each bite is rich, moist, and irresistible. Available in boxes of 6 or 12.</p>
+        <div class="menu-card-cta">Order Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+    <div class="menu-card fade-up delay-3">
+      <div class="menu-card-img">
+        <div class="menu-card-img-inner seasonal-bg">🍓</div>
+        <div class="menu-card-tag">Limited</div>
+      </div>
+      <div class="menu-card-body">
+        <h3>Seasonal Desserts</h3>
+        <p>Fresh, rotating specials made with the best seasonal produce. Strawberry choux, mango mousse tarts, chai-spiced cheesecakes — only while they last.</p>
+        <div class="menu-card-cta">See What's Fresh <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header fade-up">
+    <div class="section-eyebrow">Portfolio</div>
+    <div class="gold-divider"><span></span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg><span></span></div>
+    <h2>As Seen on <em>Instagram</em></h2>
+    <p class="gallery-handle">Follow our feed for daily inspo →&nbsp;<a href="https://instagram.com/justbakedbyarshia" target="_blank">@justbakedbyarshia</a></p>
+  </div>
+  <div class="gallery-grid">
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="gallery-item fade-up delay-1">
+      <div class="gallery-item-inner g1">🎂</div>
+      <div class="gallery-item-overlay"><div class="gallery-overlay-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    </a>
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="gallery-item fade-up delay-2">
+      <div class="gallery-item-inner g2">🧁</div>
+      <div class="gallery-item-overlay"><div class="gallery-overlay-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    </a>
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="gallery-item fade-up delay-3">
+      <div class="gallery-item-inner g3">🍰</div>
+      <div class="gallery-item-overlay"><div class="gallery-overlay-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    </a>
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="gallery-item fade-up delay-4">
+      <div class="gallery-item-inner g4">🍓</div>
+      <div class="gallery-item-overlay"><div class="gallery-overlay-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    </a>
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="gallery-item fade-up delay-1">
+      <div class="gallery-item-inner g5">🍮</div>
+      <div class="gallery-item-overlay"><div class="gallery-overlay-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    </a>
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="gallery-item fade-up delay-2">
+      <div class="gallery-item-inner g6">🎀</div>
+      <div class="gallery-item-overlay"><div class="gallery-overlay-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    </a>
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="gallery-item fade-up delay-3">
+      <div class="gallery-item-inner g7">🌸</div>
+      <div class="gallery-item-overlay"><div class="gallery-overlay-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    </a>
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="gallery-item fade-up delay-4">
+      <div class="gallery-item-inner g8">✨</div>
+      <div class="gallery-item-overlay"><div class="gallery-overlay-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    </a>
+  </div>
+  <div class="gallery-cta-wrap fade-up" style="margin-top:2.5rem;">
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="btn-outline">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      Follow on Instagram
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="contact-brand">
+    <a href="#home" class="brand">Just Baked By Arshia <span>Premium Boutique Bakery</span></a>
+    <p class="contact-tagline">Handcrafted cakes and desserts made with love, fresh for every occasion. Based in Lahore — delivering joy, one slice at a time.</p>
+    <div class="footer-social" style="margin-top:1.5rem;">
+      <a href="https://instagram.com/justbakedbyarshia" target="_blank" class="footer-social-link" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <a href="https://wa.me/923001234567" target="_blank" class="footer-social-link" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 17.282c-.232.643-1.144 1.215-1.866 1.393-.485.12-1.12.216-3.255-.699-2.73-1.157-4.493-3.913-4.629-4.096-.129-.176-1.065-1.416-1.065-2.7 0-1.285.672-1.916.909-2.177.236-.261.516-.327.688-.327.172 0 .344.002.495.009.159.007.372-.06.582.444.214.516.727 1.779.791 1.907.064.129.107.279.021.45-.086.171-.129.278-.258.429l-.389.452c-.129.15-.265.313-.114.615.15.302.668 1.102 1.434 1.785.985.877 1.815 1.148 2.073 1.277.257.129.407.108.557-.065.151-.172.645-.752.817-1.011.172-.259.344-.215.58-.129.236.086 1.499.707 1.756.836.257.129.429.193.493.3.063.107.063.621-.17 1.264z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-col">
+    <h4>Opening Hours</h4>
+    <p>Monday – Saturday</p>
+    <p>10:00 AM – 9:00 PM</p>
+    <p style="margin-top:.6rem;">Sunday</p>
+    <p>12:00 PM – 6:00 PM</p>
+    <p style="margin-top:.6rem;font-size:.75rem;color:rgba(242,184,198,0.35);">Order 48 hrs in advance for custom cakes</p>
+  </div>
+  <div class="footer-col">
+    <h4>Get in Touch</h4>
+    <a href="https://wa.me/923001234567" target="_blank">WhatsApp Orders</a>
+    <a href="https://instagram.com/justbakedbyarshia" target="_blank">@justbakedbyarshia</a>
+    <a href="mailto:hello@justbakedbyarshia.com">hello@justbakedbyarshia.com</a>
+    <p style="margin-top:.8rem;">Lahore, Pakistan</p>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <span>© 2025 Just Baked By Arshia. All rights reserved.</span>
+  <span>Made with 🤍 in Lahore</span>
+</div>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float">
+  <div class="wa-tooltip">Order Your Custom Cake!</div>
+  <a href="https://wa.me/923001234567?text=Hi%20Arshia!%20I'd%20love%20to%20order%20a%20custom%20cake%20🎂" target="_blank" class="wa-btn" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 17.282c-.232.643-1.144 1.215-1.866 1.393-.485.12-1.12.216-3.255-.699-2.73-1.157-4.493-3.913-4.629-4.096-.129-.176-1.065-1.416-1.065-2.7 0-1.285.672-1.916.909-2.177.236-.261.516-.327.688-.327.172 0 .344.002.495.009.159.007.372-.06.582.444.214.516.727 1.779.791 1.907.064.129.107.279.021.45-.086.171-.129.278-.258.429l-.389.452c-.129.15-.265.313-.114.615.15.302.668 1.102 1.434 1.785.985.877 1.815 1.148 2.073 1.277.257.129.407.108.557-.065.151-.172.645-.752.817-1.011.172-.259.344-.215.58-.129.236.086 1.499.707 1.756.836.257.129.429.193.493.3.063.107.063.621-.17 1.264z"/></svg>
+  </a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
